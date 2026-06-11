@@ -15,6 +15,13 @@ public class SistemaNotas {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        ArrayList<Alumno> lista = new ArrayList<>();
+        // Aquí él usará tu clase Alumno:
+        lista.add(new Alumno("Juan Perez", 14.5, 16.0));
+
+        for (Alumno a : lista) {
+            System.out.println(a.getNombre() + " - Promedio: " + a.calcularPromedio());
+        }
     }
     
 }
